@@ -1,0 +1,20 @@
+{
+  "tolerance": null,
+  "cases": [
+    {
+      "stdin": "l o w e r\n1\nl o\n",
+      "stdout": "lo w e r\n",
+      "hidden": false
+    },
+    {
+      "stdin": "a b c d\n2\na b\nab c\n",
+      "stdout": "abc d\n",
+      "hidden": true
+    },
+    {
+      "stdin": "x x x\n1\nx x\n",
+      "stdout": "xx x\n",
+      "hidden": true
+    }
+  ]
+}

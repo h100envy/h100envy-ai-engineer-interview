@@ -1,0 +1,20 @@
+{
+  "tolerance": null,
+  "cases": [
+    {
+      "stdin": "kitten\nsitting\n",
+      "stdout": "3\n",
+      "hidden": false
+    },
+    {
+      "stdin": "abc\nabc\n",
+      "stdout": "0\n",
+      "hidden": true
+    },
+    {
+      "stdin": "a\n\n",
+      "stdout": "1\n",
+      "hidden": true
+    }
+  ]
+}

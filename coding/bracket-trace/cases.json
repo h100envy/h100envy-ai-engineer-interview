@@ -1,0 +1,30 @@
+{
+  "tolerance": null,
+  "cases": [
+    {
+      "stdin": "([]){}\n",
+      "stdout": "1\n",
+      "hidden": false
+    },
+    {
+      "stdin": "([)]\n",
+      "stdout": "0\n",
+      "hidden": true
+    },
+    {
+      "stdin": "(\n",
+      "stdout": "0\n",
+      "hidden": true
+    },
+    {
+      "stdin": "abc\n",
+      "stdout": "0\n",
+      "hidden": true
+    },
+    {
+      "stdin": "\n",
+      "stdout": "1\n",
+      "hidden": true
+    }
+  ]
+}

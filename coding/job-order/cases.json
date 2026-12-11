@@ -1,0 +1,20 @@
+{
+  "tolerance": null,
+  "cases": [
+    {
+      "stdin": "4 3\n1 0\n2 0\n3 1\n",
+      "stdout": "2 3 1 0\n",
+      "hidden": false
+    },
+    {
+      "stdin": "2 2\n0 1\n1 0\n",
+      "stdout": "-1\n",
+      "hidden": true
+    },
+    {
+      "stdin": "3 0\n",
+      "stdout": "0 1 2\n",
+      "hidden": true
+    }
+  ]
+}
